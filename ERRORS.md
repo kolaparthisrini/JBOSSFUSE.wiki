@@ -12,5 +12,21 @@ Also make sure ,u had below bundles:javax.servlet
 org.apache.felix.gogo.runtime
 org.eclipse.osgi.services
 </pre>
-2)
+2)org.apache.maven.surefire.util.SurefireReflectionException when i run a maven project in eclipse.
+Solution)
+6
+down vote
+You have to define the maven-surefire-plugin in the pluginManagement section like the following:
+
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-surefire-plugin</artifactId>
+          <version>2.14.1</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
 
