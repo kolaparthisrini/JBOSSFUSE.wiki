@@ -12,7 +12,7 @@ Also make sure ,u had below bundles:javax.servlet
 org.apache.felix.gogo.runtime
 org.eclipse.osgi.services
 </pre>
-
+---------------------------------------
 2)org.apache.maven.surefire.util.SurefireReflectionException when i run a maven project in eclipse.
 Solution)
 You have to define the maven-surefire-plugin in the pluginManagement section like the following:
@@ -27,3 +27,7 @@ You have to define the maven-surefire-plugin in the pluginManagement section lik
       </plugins>
     </pluginManagement>
   </build>
+--------------------------------------------
+3)Java : Unsupported major.minor version 51.0
+Solu)This is because the “jar” is compiled with JDK 1.7, but you try to run in a JDK 1.6 environment.
+To fix it, download JDK 7, and change the default JDK from 1.6 to 1.7
