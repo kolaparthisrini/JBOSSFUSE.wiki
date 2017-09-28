@@ -15,10 +15,7 @@ org.eclipse.osgi.services
 <pre>
 2)org.apache.maven.surefire.util.SurefireReflectionException when i run a maven project in eclipse.
 Solution)
-6
-down vote
 You have to define the maven-surefire-plugin in the pluginManagement section like the following:
-
   <build>
     <pluginManagement>
       <plugins>
@@ -30,5 +27,4 @@ You have to define the maven-surefire-plugin in the pluginManagement section lik
       </plugins>
     </pluginManagement>
   </build>
-
 </pre>
