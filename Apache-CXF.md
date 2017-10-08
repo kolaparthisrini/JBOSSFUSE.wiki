@@ -1,0 +1,1 @@
+https://www.cvedetails.com/vulnerability-list/vendor_id-45/product_id-19906/Apache-CXF.html
