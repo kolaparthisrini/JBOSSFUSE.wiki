@@ -7,6 +7,12 @@ FUSEIDE-6.0.0.129---JBOSS FUSE IDE<br>
 Spring STS====for Spring core and camel<br>
 Redhatdevstudio---for Apache camel(alternative to fuse IDE)optional<br>
 jboss-fuse-karaf-6.3.0.redhat-187---Karaf server/container<br>
+----------------------------------------
+camel-core----for designing camel apps
+camel-test-blueprint----for end to end unit testing
+camel-blueprint-----designing camel apps with blueprint capabilities
+
+slf4j---for logging
 
 
 
