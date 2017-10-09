@@ -18,7 +18,6 @@ and click on karaf.bat
 on success>>> logon to http://localhost:8181
   provide password as admin
    username as admin
-
-
 </pre>
-
+---------------------------
+for Redhat Developer Studio :::https://developers.redhat.com/products/devstudio/download/
