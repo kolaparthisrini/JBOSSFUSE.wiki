@@ -7,14 +7,18 @@ FUSEIDE-6.0.0.129---JBOSS FUSE IDE<br>
 Spring STS====for Spring core and camel<br>
 Redhatdevstudio---for Apache camel(alternative to fuse IDE)optional<br>
 jboss-fuse-karaf-6.3.0.redhat-187---Karaf server/container<br>
-----------------------------------------
+----------------------------------------<pre>
 camel-core----for designing camel apps
 camel-test-blueprint----for end to end unit testing
 camel-blueprint-----designing camel apps with blueprint capabilities
-
 slf4j---for logging
+-------------------------------
+go to jboss-fuse-6.3.0.redhat-187\bin>>location
+and click on karaf.bat
+on success>>> logon to http://localhost:8181
+  provide password as admin
+   username as admin
 
 
-
-
+</pre>
 
