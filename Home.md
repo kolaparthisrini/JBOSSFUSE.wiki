@@ -1,4 +1,14 @@
 DownLoad Links
 --------------------
-For KAraf =====>http://www.apache.org/dyn/closer.lua/karaf/4.1.2/apache-karaf-4.1.2.zip
-https://developers.redhat.com/downloads/
+For KAraf =====>http://www.apache.org/dyn/closer.lua/karaf/4.1.2/apache-karaf-4.1.2.zip<br>
+https://developers.redhat.com/downloads/<br>
+-----------------------------------------------------
+FUSEIDE-6.0.0.129---JBOSS FUSE IDE
+Spring STS====for Spring core and camel
+Redhatdevstudio---for Apache camel(alternative to fuse IDE)optional
+jboss-fuse-karaf-6.3.0.redhat-187---Karaf server/container
+
+
+
+
+
