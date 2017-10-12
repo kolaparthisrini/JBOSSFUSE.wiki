@@ -4,8 +4,6 @@ Command	Description
 help
 Lists the available commands.
 ss
-Lists the installed bundles and their status.
-ss vogella
 Lists bundles and their status that have vogella within their name.
 start <bundle-id>
 Starts the bundle with the <bundle-id> ID.
