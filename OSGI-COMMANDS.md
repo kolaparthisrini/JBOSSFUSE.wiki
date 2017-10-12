@@ -1,4 +1,6 @@
 Command	Description
+---------------------  
+<pre>
 help
 Lists the available commands.
 ss
@@ -21,3 +23,5 @@ headers <bundle-id>
 Shows the MANIFST.MF information for a bundle.
 services filter
 Shows all available services and their consumer. Filter is an optional LDAP filter, e.g., to see all services which provide a ManagedService implementation use the "services (objectclass=*ManagedService)" command.
+
+</pre>
