@@ -1,7 +1,12 @@
 DownLoad Links
---------------------<br>
+--------------------<pre>
 For KAraf =====>http://www.apache.org/dyn/closer.lua/karaf/4.1.2/apache-karaf-4.1.2.zip<br>
-https://developers.redhat.com/downloads/<br>
+https://developers.redhat.com/downloads/
+
+https://tools.jboss.org/features/fusetools.html
+http://camel.apache.org/uris.html
+http://camel.apache.org/karaf.html
+</pre>
 -----------------------------------------------------
 FUSEIDE-6.0.0.129---JBOSS FUSE IDE<br>
 Spring STS====for Spring core and camel<br>
