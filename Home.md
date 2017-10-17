@@ -6,6 +6,7 @@ https://developers.redhat.com/downloads/
 https://tools.jboss.org/features/fusetools.html
 http://camel.apache.org/uris.html
 http://camel.apache.org/karaf.html
+https://marketplace.eclipse.org/content/red-hat-jboss-developer-studio
 </pre>
 -----------------------------------------------------
 FUSEIDE-6.0.0.129---JBOSS FUSE IDE<br>
