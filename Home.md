@@ -27,3 +27,5 @@ on success>>> logon to http://localhost:8181
 </pre>
 ---------------------------
 for Redhat Developer Studio :::https://developers.redhat.com/products/devstudio/download/
+
+Note:You cannot install Red Hat JBoss Fuse IDE into a Spring STS Eclipse distribution because Red Hat JBoss Fuse IDE uses m2e, while Spring uses m2eclipse.
